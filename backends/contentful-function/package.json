@@ -13,8 +13,8 @@
     "@ai-translator-for-contentful/provider": "workspace:*"
   },
   "devDependencies": {
-    "@contentful/app-scripts": "^2.3.0",
-    "@contentful/node-apps-toolkit": "^3.11.1",
-    "@tsconfig/recommended": "1.0.8"
+    "@contentful/app-scripts": "^4.1.16",
+    "@contentful/node-apps-toolkit": "^4.1.0",
+    "@tsconfig/recommended": "1.0.14"
   }
 }

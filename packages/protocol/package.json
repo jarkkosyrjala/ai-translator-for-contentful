@@ -11,6 +11,6 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@rgrove/parse-xml": "^5.0.0"
+    "@rgrove/parse-xml": "^5.2.0"
   }
 }
