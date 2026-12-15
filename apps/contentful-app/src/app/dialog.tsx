@@ -93,8 +93,7 @@ type DialogResult = {
 export type RunProgress = { request: number; requests: number; ready: number; total: number; running: string[] };
 // A retry waiting for the editor to start it.
 export type PendingRetry =
-  | { keys: string[]; smaller: boolean; plan: RunPlan }
-  | { keys: string[]; smaller: boolean; message: string };
+  { keys: string[]; smaller: boolean; plan: RunPlan } | { keys: string[]; smaller: boolean; message: string };
 type BackendPolicy = { limits: PlanningLimits };
 
 const contextValue = (value: unknown) =>

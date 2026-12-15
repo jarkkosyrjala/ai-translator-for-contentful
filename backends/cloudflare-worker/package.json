@@ -16,8 +16,8 @@
   },
   "devDependencies": {
     "@ai-translator-for-contentful/relay-conformance": "workspace:*",
-    "@cloudflare/workers-types": "^5.20261021.1",
+    "@cloudflare/workers-types": "^5.20261210.1",
     "esbuild": "^0.28.2",
-    "wrangler": "^4.151.3"
+    "wrangler": "^4.173.1"
   }
 }

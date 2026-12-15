@@ -14,3 +14,7 @@ overrides:
   '@platejs/utils': 53.3.15
   slate: 0.126.2
   slate-react: 0.127.1
+  # Azurite pulls in older versions through its telemetry and database clients.
+  '@azure/monitor-opentelemetry>@opentelemetry/instrumentation-http': 0.222.0
+  '@azure/ms-rest-js>uuid': 11.1.1
+  'sequelize>uuid': 11.1.1

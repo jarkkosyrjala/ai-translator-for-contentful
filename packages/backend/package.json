@@ -23,8 +23,8 @@
   "devDependencies": {
     "@ai-translator-for-contentful/relay-conformance": "workspace:*",
     "@azure/data-tables": "^13.3.2",
-    "@azure/functions": "^4.17.0",
-    "azurite": "^3.37.0",
+    "@azure/functions": "^4.17.1",
+    "azurite": "^3.38.0",
     "esbuild": "^0.28.2"
   }
 }

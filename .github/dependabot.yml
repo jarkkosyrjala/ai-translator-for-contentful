@@ -5,6 +5,12 @@ updates:
     schedule:
       interval: weekly
       day: monday
+    # Contentful field editors use CodeMirror 5 styles and require Lingui 5.
+    ignore:
+      - dependency-name: codemirror
+        update-types: ['version-update:semver-major']
+      - dependency-name: '@lingui/core'
+        update-types: ['version-update:semver-major']
     groups:
       pnpm-workspace:
         patterns:

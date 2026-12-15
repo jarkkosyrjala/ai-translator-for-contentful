@@ -22,8 +22,7 @@ import {
 } from './config';
 
 export type FunctionTranslateResult =
-  | TranslateResponse
-  | { contract: typeof RELAY_CONTRACT_VERSION; requestId: string; errorCode: FunctionErrorCode };
+  TranslateResponse | { contract: typeof RELAY_CONTRACT_VERSION; requestId: string; errorCode: FunctionErrorCode };
 
 // Typed by the fields the handler reads, so callers can pass just those.
 export const handler = (async (

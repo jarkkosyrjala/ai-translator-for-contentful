@@ -14,12 +14,12 @@
   "dependencies": {
     "@ai-translator-for-contentful/backend": "workspace:*",
     "@azure/data-tables": "^13.3.2",
-    "@azure/functions": "^4.17.0",
-    "@azure/identity": "^4.14.0"
+    "@azure/functions": "^4.17.1",
+    "@azure/identity": "^4.14.1"
   },
   "devDependencies": {
     "@ai-translator-for-contentful/relay-conformance": "workspace:*",
-    "azurite": "^3.37.0",
+    "azurite": "^3.38.0",
     "esbuild": "^0.28.2"
   }
 }

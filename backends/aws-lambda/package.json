@@ -12,13 +12,13 @@
   },
   "dependencies": {
     "@ai-translator-for-contentful/relay": "workspace:*",
-    "@aws-lambda-powertools/parameters": "^2.36.0",
-    "@aws-sdk/client-dynamodb": "^3.1156.0",
-    "@aws-sdk/client-secrets-manager": "^3.1156.0"
+    "@aws-lambda-powertools/parameters": "^2.37.0",
+    "@aws-sdk/client-dynamodb": "^3.1189.0",
+    "@aws-sdk/client-secrets-manager": "^3.1189.0"
   },
   "devDependencies": {
     "@ai-translator-for-contentful/relay-conformance": "workspace:*",
-    "@types/aws-lambda": "^8.10.164",
+    "@types/aws-lambda": "^8.10.165",
     "esbuild": "^0.28.2"
   }
 }

@@ -1,7 +1,5 @@
 export type ProviderAuth =
-  | { mode: 'bearer'; secret: string }
-  | { mode: 'header'; name: string; secret: string }
-  | { mode: 'none' };
+  { mode: 'bearer'; secret: string } | { mode: 'header'; name: string; secret: string } | { mode: 'none' };
 
 export type ProviderRequestOptions = {
   temperature?: number;
